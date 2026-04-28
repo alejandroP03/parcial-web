@@ -1,0 +1,35 @@
+<div class="min-h-dvh">
+  <header class="sticky top-0 z-10 border-b border-zinc-800 bg-zinc-950/80 px-4 py-3 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4">
+      <a
+        class="rounded px-2 py-1 text-base font-semibold leading-none text-zinc-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-300"
+        routerLink="/users"
+      >
+        GitHub Viewer
+      </a>
+
+      <nav class="flex items-center gap-4" aria-label="Navegación principal">
+        <a
+          class="rounded px-2 py-1 text-sm font-medium text-zinc-300 transition hover:text-zinc-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-300"
+          routerLink="/users"
+          routerLinkActive="text-zinc-100"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          Usuarios
+        </a>
+        <a
+          class="rounded px-2 py-1 text-sm font-medium text-zinc-300 transition hover:text-zinc-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-300"
+          routerLink="/repositories"
+          routerLinkActive="text-zinc-100"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          Repositorios
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto w-full max-w-6xl p-4">
+    <router-outlet></router-outlet>
+  </main>
+</div>
